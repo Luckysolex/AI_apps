@@ -1,0 +1,6 @@
+{
+  "name": "Abuja Recreation Finder",
+  "description": "An intelligent location-based recreation assistant for discovering premier events, parks, family, dining, and fitness options within Abuja FCT, Nigeria.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

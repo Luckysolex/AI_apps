@@ -1,0 +1,257 @@
+import { RecreationSpot, RecreationCategory, CostLevel } from "./types";
+
+export const ABUJA_RECREATION_SPOTS: RecreationSpot[] = [
+  {
+    id: "millennium-park",
+    name: "Millennium Park",
+    category: RecreationCategory.OUTDOOR,
+    area: "Maitama",
+    coords: { latitude: 9.0888, longitude: 7.4990 },
+    description: "The largest public park in Abuja, conceived by designer Manfredi Nicoletti and opened by Queen Elizabeth II. Features beautifully manicured lawns, fountains, paved walking paths, and a flowing river. Ideal for picnic gatherings, relaxed reading, family time, and wedding photography.",
+    costLevel: CostLevel.FREE,
+    bestTime: "Late afternoon (4:00 PM – 6:30 PM) or weekend mornings",
+    suitableFor: ["Family", "Couples", "Individual", "Groups", "Friends"],
+    rating: 4.6,
+    ratingCount: 3840,
+    safetyStatus: "Highly secure with standard park rangers and perimeter fencing.",
+    operatingHours: "6:00 AM – 8:00 PM Daily"
+  },
+  {
+    id: "jabi-lake-park",
+    name: "Jabi Lake Park & Mall",
+    category: RecreationCategory.WATER_RESORT,
+    area: "Jabi",
+    coords: { latitude: 9.0740, longitude: 7.4248 },
+    description: "An iconic lakeside resort area in Abuja offering a unique blend of nature and commerce. Enjoy water boat rides, outdoor workouts, picnics under eucalyptus trees, and speed boating. Directly adjacent is Jabi Lake Mall for shopping, food courts, and movies.",
+    costLevel: CostLevel.BUDGET,
+    bestTime: "Saturdays for fitness activities; Sunsets for romantic views",
+    suitableFor: ["Friends", "Couples", "Family", "Individual", "Groups"],
+    rating: 4.4,
+    ratingCount: 5210,
+    safetyStatus: "Safe and active. Always look out for lifeguards near water activities.",
+    operatingHours: "7:00 AM – 10:00 PM Daily"
+  },
+  {
+    id: "central-park-abuja",
+    name: "Central Park Abuja",
+    category: RecreationCategory.OUTDOOR,
+    area: "Central Business District",
+    coords: { latitude: 9.0560, longitude: 7.4815 },
+    description: "A premium, massive recreational space in the heart of the city. Features a professional go-kart racetrack, synthetic football pitches, paintball arenas, a children's playground, and lush garden walkways. Home to 'Tapas on the Green' restaurant for open-air dining.",
+    costLevel: CostLevel.MODERATE,
+    bestTime: "Weekends, afternoons, and breezy evenings",
+    suitableFor: ["Groups", "Friends", "Family", "Couples"],
+    rating: 4.7,
+    ratingCount: 2280,
+    safetyStatus: "Extremely secure, walled compound with gated access and private security.",
+    operatingHours: "10:00 AM – 10:00 PM Daily"
+  },
+  {
+    id: "thought-pyramid",
+    name: "Thought Pyramid Art Centre",
+    category: RecreationCategory.TOURISM,
+    area: "Wuse II",
+    coords: { latitude: 9.0768, longitude: 7.4812 },
+    description: "An architectural marvel housing some of the most profound contemporary African art, sculptures, and historical crafts. Features galleries, an art library, and a beautiful outdoor garden. Regularly hosts literary events, art exhibitions, and cultural talks.",
+    costLevel: CostLevel.FREE,
+    bestTime: "Tuesdays to Saturdays, 10:00 AM – 7:00 PM",
+    suitableFor: ["Individual", "Couples", "Friends", "Students"],
+    rating: 4.5,
+    ratingCount: 890,
+    safetyStatus: "Very safe, located in the prominent commercial center of Wuse II.",
+    operatingHours: "9:00 AM – 8:00 PM Daily"
+  },
+  {
+    id: "aso-rock-view",
+    name: "Aso Rock Vantage Lookout",
+    category: RecreationCategory.TOURISM,
+    area: "Asokoro",
+    coords: { latitude: 9.0492, longitude: 7.5312 },
+    description: "The iconic monolithic rock structure that dominates the Abuja skyline. Standing at 400 meters high, the surrounding area offers majestic sightseeing vantage points. (Note: The rock itself is adjacent to presidential villa so close approaches are restricted, but our recommended path offers panoramic views and photogenic backdrops).",
+    costLevel: CostLevel.FREE,
+    bestTime: "Early Morning (6:30 AM – 8:00 AM) for golden sunrises",
+    suitableFor: ["Tourists", "Individual", "Couples", "Friends"],
+    rating: 4.3,
+    ratingCount: 1450,
+    safetyStatus: "High-security zones surround the area. Respect signages and avoid military zones.",
+    operatingHours: "Accessible during daylight hours"
+  },
+  {
+    id: "childrens-zoo",
+    name: "National Children's Park and Zoo",
+    category: RecreationCategory.FAMILY,
+    area: "Asokoro",
+    coords: { latitude: 9.0715, longitude: 7.5134 },
+    description: "Nestled under the shadow of Aso Rock, this animal conservatory features lions, ostriches, crocodiles, camels, and a variety of birds. Includes large children's play fields, bouncing castles, horse riding, and pleasant picnic spots by the lake.",
+    costLevel: CostLevel.BUDGET,
+    bestTime: "Morning (when animals are most active) or weekend afternoons",
+    suitableFor: ["Family", "Children", "Groups", "Students"],
+    rating: 4.0,
+    ratingCount: 1120,
+    safetyStatus: "Safe family-friendly site. Fenced exhibits; follow all children supervision guidelines.",
+    operatingHours: "9:00 AM – 6:00 PM Daily"
+  },
+  {
+    id: "crush-cafe",
+    name: "Crush Cafe",
+    category: RecreationCategory.FOOD_SOCIAL,
+    area: "Gwarinpa",
+    coords: { latitude: 9.1158, longitude: 7.3912 },
+    description: "A trendy sports bar, lounge, and recreational hotspot in Gwarinpa. Offers delicious grilled fish, cocktails, outdoor table tennis, dynamic volleyball courts, bowling lanes, and arcade games. Perfect for casual evening meetups and sports viewing.",
+    costLevel: CostLevel.MODERATE,
+    bestTime: "Friday and Saturday nights, and Sunday afternoons",
+    suitableFor: ["Friends", "Groups", "Couples", "Individual"],
+    rating: 4.2,
+    ratingCount: 1980,
+    safetyStatus: "Active, popular, and well-lit neighborhood venue with reliable security.",
+    operatingHours: "11:00 AM – Midnight Daily"
+  },
+  {
+    id: "almat-farms",
+    name: "Almat Farms & Resort",
+    category: RecreationCategory.WATER_RESORT,
+    area: "Kuje",
+    coords: { latitude: 8.8655, longitude: 7.2114 },
+    description: "An agro-touristic resort nestled in the countryside of Kuje. Offers quad biking, horseback riding, kayaking, hiking trails, volleyball, zoological exhibits, and luxury cabin accommodation. A serene escape from urban Abuja stress.",
+    costLevel: CostLevel.PREMIUM,
+    bestTime: "Full weekend getaways or early day-trips starting at 9:00 AM",
+    suitableFor: ["Family", "Couples", "Groups", "Friends"],
+    rating: 4.8,
+    ratingCount: 1730,
+    safetyStatus: "Closed private ranch with professional gated entry checks and resort-wide patrols.",
+    operatingHours: "8:00 AM – 8:00 PM Daily (Guests lodging 24/7)"
+  },
+  {
+    id: "sarius-palmetum",
+    name: "Sarius Palmetum & Botanical Gardens",
+    category: RecreationCategory.OUTDOOR,
+    area: "Maitama",
+    coords: { latitude: 9.0912, longitude: 7.4842 },
+    description: "An exquisite botanical garden dedicated to palm tree conservation and tropical flora. Spans several acres of peaceful foliage, pathways, and beautiful streams. Popular for tranquil walks, bird watching, poetry reading, and eco-tourism.",
+    costLevel: CostLevel.MODERATE,
+    bestTime: "Morning walks or breezy quiet afternoons",
+    suitableFor: ["Individual", "Couples", "Family"],
+    rating: 4.5,
+    ratingCount: 650,
+    safetyStatus: "Regulated access which ensures a peaceful, safe, and undisturbed experience.",
+    operatingHours: "8:00 AM – 6:00 PM Daily"
+  },
+  {
+    id: "magic-land",
+    name: "Magic Land Amusement Park",
+    category: RecreationCategory.FAMILY,
+    area: "Central Business District",
+    coords: { latitude: 9.0392, longitude: 7.4645 },
+    description: "Formerly known as Wonderland, this is Abuja's most prominent amusement park. Equipped with thrill rides, roller coasters, carousels, water slides, a horror house, and game arcades. Scattered with restaurants and snack stalls for families.",
+    costLevel: CostLevel.BUDGET,
+    bestTime: "Public holidays and sunny weekend afternoons",
+    suitableFor: ["Family", "Children", "Groups", "Friends"],
+    rating: 4.1,
+    ratingCount: 4200,
+    safetyStatus: "Gated park; ride inspections conducted regularly. Parents should monitor kids.",
+    operatingHours: "10:00 AM – 8:00 PM Daily"
+  },
+  {
+    id: "usuma-dam",
+    name: "Usuma Dam & Hiking Trail",
+    category: RecreationCategory.WATER_RESORT,
+    area: "Bwari / Usuma Dam",
+    coords: { latitude: 9.1824, longitude: 7.4212 },
+    description: "A spectacular man-made lake and reservoir that supplies drinking water to Abuja. Features dramatic rocky hills, hiking trails around the lakeside, picnic setups, and breathtaking sunset water views. Popular among local hiking groups.",
+    costLevel: CostLevel.FREE,
+    bestTime: "Saturday morning (6:30 AM) for group hikes, or 4:30 PM for sunset picnics",
+    suitableFor: ["Individual", "Friends", "Groups", "Tourists"],
+    rating: 4.6,
+    ratingCount: 1310,
+    safetyStatus: "Generally safe. Stay in groups when hiking. Swimming is strictly prohibited.",
+    operatingHours: "Open during daylight hours"
+  },
+  {
+    id: "bmt-gardens",
+    name: "BMT Gardens",
+    category: RecreationCategory.OUTDOOR,
+    area: "Wuse II",
+    coords: { latitude: 9.0742, longitude: 7.4876 },
+    description: "A hidden leafy sanctuary in Wuse II offering a park, zoo exhibits, libraries, swimming pools, gym clubs, and cozy seating cabins. Also features a bar and grill. Great for individuals looking to study or groups desiring social drinks.",
+    costLevel: CostLevel.BUDGET,
+    bestTime: "Weekday lunch breaks or weekend social gatherings",
+    suitableFor: ["Individual", "Family", "Friends", "Couples"],
+    rating: 4.3,
+    ratingCount: 1620,
+    safetyStatus: "Safe and welcoming neighborhood garden, tucked nicely away in a guarded street.",
+    operatingHours: "7:00 AM – 11:00 PM Daily"
+  },
+  {
+    id: "nike-art-gallery",
+    name: "Nike Art Gallery (Abuja Branch)",
+    category: RecreationCategory.TOURISM,
+    area: "Airport Road (Pyakasa)",
+    coords: { latitude: 8.9950, longitude: 7.3750 },
+    description: "A wonderful extension of Chief Nike Davies-Okundaye's cultural gallery legacy. Offers spectacular textile dyeing workshops (Adire), fine African paintings, traditional wooden carvings, and beadwork. A gorgeous sensory trip for cultural tourism in FCT.",
+    costLevel: CostLevel.FREE,
+    bestTime: "Mid-day, Monday through Saturday",
+    suitableFor: ["Tourists", "Individual", "Couples", "Friends", "Students"],
+    rating: 4.8,
+    ratingCount: 740,
+    safetyStatus: "Very safe, with dedicated security staff inside the gallery grounds.",
+    operatingHours: "9:00 AM – 6:00 PM Daily"
+  },
+  {
+    id: "retro-arcade",
+    name: "Playworld Entertainment Arcade",
+    category: RecreationCategory.ENTERTAINMENT,
+    area: "Jabi",
+    coords: { latitude: 9.0725, longitude: 7.4255 },
+    description: "Modern gaming hub offering VR headsets, interactive racing simulators, basketball shootouts, air hockey, and bowling lanes within Jabi Lake Mall. Features a vibrant, high-energy environment for kids, teens, and young professionals.",
+    costLevel: CostLevel.MODERATE,
+    bestTime: "Weekend afternoons and evening playdates",
+    suitableFor: ["Friends", "Groups", "Children", "Couples"],
+    rating: 4.4,
+    ratingCount: 1050,
+    safetyStatus: "Fully air-conditioned indoor facility with continuous sanitization and mall security.",
+    operatingHours: "10:00 AM – 9:00 PM Daily"
+  },
+  {
+    id: "hustle-bustle",
+    name: "Hustle & Bustle Lounge",
+    category: RecreationCategory.NIGHTLIFE,
+    area: "Wuse II",
+    coords: { latitude: 9.0792, longitude: 7.4818 },
+    description: "Abuja’s premier mega-entertainment lounge and nightlife complex, featuring stunning lighting, dance floors, outdoor seating, and live DJs playing Afrobeat tracks. Renowned for its social vibe, exceptional finger foods, and regular celeb appearances.",
+    costLevel: CostLevel.PREMIUM,
+    bestTime: "Thursday to Sunday nights, from 11:00 PM onwards",
+    suitableFor: ["Friends", "Groups", "Couples"],
+    rating: 4.2,
+    ratingCount: 2310,
+    safetyStatus: "Heavy venue security, strict valet parking, ID verification on special nights.",
+    operatingHours: "7:00 PM – 5:00 AM Daily"
+  },
+  {
+    id: "bodyline-fitness",
+    name: "Bodyline Fitness & Gym Centre",
+    category: RecreationCategory.SPORTS,
+    area: "Wuse II",
+    coords: { latitude: 9.0735, longitude: 7.4760 },
+    description: "A luxury sports recreation club providing an Olympic-sized indoor swimming pool, spinning rooms, full bodybuilding equipment, a tennis court, a squash court, and yoga studios. Offers day passes and monthly memberships.",
+    costLevel: CostLevel.PREMIUM,
+    bestTime: "Early mornings (6:00 AM – 8:30 AM) or after work hours",
+    suitableFor: ["Individual", "Friends", "Couples"],
+    rating: 4.5,
+    ratingCount: 540,
+    safetyStatus: "Highly secure compound with professional athletic instructors on-site.",
+    operatingHours: "6:00 AM – 9:00 PM (Sundays: Noon – 6:00 PM)"
+  }
+];
+
+// Helper formula (Haversine) to compute simple distances in kilometers
+export function calculateDistance(lat1: number, lon1: number, lat2: number, lon2: number): number {
+  const R = 6371; // Earth's radius in km
+  const dLat = (lat2 - lat1) * Math.PI / 180;
+  const dLon = (lon2 - lon1) * Math.PI / 180;
+  const a =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+    Math.sin(dLon / 2) * Math.sin(dLon / 2);
+  const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  return parseFloat((R * c).toFixed(1)); // Return rounded to 1 decimal place
+}
